@@ -15,6 +15,10 @@ An MCP server that provides AI agents with real-time access to DEX liquidity poo
 - **Fetch Top Pools**: Get top pools for a specific network or DEX, sorted by transaction count or volume.
 - **Search Pools**: Search for pools on a specific network using a query term (e.g., token name or symbol).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-dex-pools-mcp).
+
 ## Prerequisites
 
 - Python 3.10 or higher
